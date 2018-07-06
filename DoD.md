@@ -9,7 +9,7 @@
 
 * Meets Continuous Delivery Requirements – **Mandatory**
 
-* Code Review done – Mandatory if code changes 
+* Code Review is done – Mandatory if code changes 
 
 * No show-stoppers (no critical bugs) – **Mandatory** recommendation is no bugs
 
